@@ -24,6 +24,8 @@ You can see it. (may also be Concealed)
     - (Some other "Unobtrusive" action)
 - If you strike while **Hidden**, the attack is resolved first, and the target is **flat-footed**, then you become **Observed**
 ### Sneak
+*Use to lower your state of detection from **[Hidden](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#hidden)*** -> **[Undetected](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#undetected)***. This requires you to move to a new space.*
+
 ### Create a Diversion
 ### Conceal an Object
 
