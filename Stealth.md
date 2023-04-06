@@ -3,9 +3,11 @@
 You have no idea it is nearby.
 ### Undetected
 You do not know where it is. (May or may not know it is present)
+
 ![image](https://user-images.githubusercontent.com/79132112/230269410-696b29e4-b2d9-44b5-924d-12000e49b098.png)
 ### Hidden
 Know creature's exact location, but you can't see it.
+
 ![image](https://user-images.githubusercontent.com/79132112/230269351-db53c942-864e-490e-a103-c7e9e6c27955.png)
 ### Observed
 You can see it. (may also be Concealed)
