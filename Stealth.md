@@ -1,18 +1,16 @@
-# Stealth in PF2E
-
-## States of Detection
-### Unnoticed
+# States of Detection
+## Unnoticed
 You have no idea it is nearby
-### Undetected
+## Undetected
 You do not know where it is. (May or may not know it is present)
-### Hidden
+## Hidden
 Know creature's exact location, but you can't see it.
-### Observed
+## Observed
 You can see it. (may also be Concealed)
 
-## Stealthy Actions
+# Stealthy Actions
 
-### Hide
+## Hide
 *Use to lower your state of Detection from **[Observed](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#observed)** -> **[Hidden](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#hidden)***
 - Make a _Stealth Check_ contested by _Perception DC_ of everyone observing you. If successful you gain the **[Hidden](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#hidden)** state from everyone who's DC you beat.
   - Must have either **Cover** or the **Concealed** condition with the observer
