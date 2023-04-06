@@ -1,6 +1,6 @@
 # States of Detection
 ### Unnoticed
-You have no idea it is nearby
+You have no idea it is nearby.
 ### Undetected
 You do not know where it is. (May or may not know it is present)
 ![image](https://user-images.githubusercontent.com/79132112/230269410-696b29e4-b2d9-44b5-924d-12000e49b098.png)
@@ -35,7 +35,20 @@ You can see it. (may also be Concealed)
 - **Critical Failure** - you are **[Observed](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#observed)**.
 ## Create a Diversion
 ## Conceal an Object
-
+# Finding Creatures
+## Senses
+### Precise Sense
+### Imprecise Sense
+### Vague Sense
+## Effects Obscuring Sight
+### Darkness
+### Dim Light
+### Smoke (Concealment)
+### Cover
+### Invisibility
+## Actions to Find Creatures
+### Seek
+### Point out
 # Sources
 - [How it's Played -  Pathfinder (2e): Basics of Stealth](https://www.youtube.com/watch?v=CFR-7N_nOS0&ab_channel=HowIt%27sPlayed)
 - [The Rules Lawyer - FIX D&D Stealth + Hiding: LET's LEARN Pathfinder 2e's rules (Part 1: Rules Explanation)](https://youtu.be/W6dionuX9ec) - Art from his examples
