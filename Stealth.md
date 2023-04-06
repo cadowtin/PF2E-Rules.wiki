@@ -27,9 +27,9 @@ You can see it. (may also be Concealed)
 *Use to lower your state of detection from **[Hidden](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#hidden)** -> **[Undetected](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#undetected)**. This requires you to move to a new space.*
 - Move up to half Speed. At the end of the move, make a secret *Stealth Check* vs the *Perception DCs* of those you are hiding from.
 - At the end of your move any creatures you don't have *Cover* or *Concealment* with **[Observe](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#observed)** you.
-- **Success** gain the **[Undetected](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#undetected)** state.
-- **Failure** gain the **[Hidden](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#hidden)** state with anyone you have cover or concealment with.
-- **Critical failure** you are **[Observed](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#observed)**.
+- **Success** - gain the **[Undetected](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#undetected)** state.
+- **Failure** - gain the **[Hidden](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#hidden)** state with anyone you have cover or concealment with.
+- **Critical Failure** - you are **[Observed](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#observed)**.
 ## Create a Diversion
 ## Conceal an Object
 
