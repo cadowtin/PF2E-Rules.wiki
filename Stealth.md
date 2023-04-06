@@ -13,6 +13,14 @@
 - Make a _Stealth Check_ contested by _Perception DC_ of everyone observing you. If successful you gain the **Hidden** state from everyone who's DC you beat.
   - Must have either **Cover** or the **Concealed** condition with the observer
   - Add any bonus from Cover to your **Stealth Check**
+- Instantly become **Observed** if you:
+  - Lose *Cover* & *Concealment*
+  - Take any action that isn't: 
+    - **Sneak**
+    - **Step**
+    - **Hide**
+    - (Some other "Unobtrusive" action)
+- If you strike while **Hidden**, the attack is resolved first, and the target is **flat-footed**, then you become **Observed**
 ### Sneak
 ### Create a Diversion
 ### Conceal an Object
