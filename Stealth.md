@@ -10,8 +10,7 @@
 
 ### Hide
 *Use to lower your state of Detection from **Observed** -> **Hidden***
-- Make a _Stealth Check_ contested by _Perception DC_ of everyone observing you.
-  - If successful you gain the **Hidden** state from everyone who's DC you beat.
+- Make a _Stealth Check_ contested by _Perception DC_ of everyone observing you. If successful you gain the **Hidden** state from everyone who's DC you beat.
   - Must have either **Cover** or the **Concealed** condition with the observer
   - Add any bonus from Cover to your **Stealth Check**
 ### Sneak
