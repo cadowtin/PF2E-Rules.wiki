@@ -9,6 +9,14 @@
 ## Stealthy Actions
 
 ### Hide
+*Use to lower your state of Detection from **Observed** -> **Hidden***
+- Make a _Stealth Check_ contested by _Perception DC_ of everyone observing you.
+  - If successful you gain the **Hidden** state from everyone who's DC you beat.
+  - Must have either **Cover** or the **Concealed** condition with the observer
+  - Add any bonus from Cover to your **Stealth Check**
+### Sneak
+### Create a Diversion
+### Conceal an Object
 
 # Sources
 - [How it's Played -  Pathfinder (2e): Basics of Stealth](https://www.youtube.com/watch?v=CFR-7N_nOS0&ab_channel=HowIt%27sPlayed)
