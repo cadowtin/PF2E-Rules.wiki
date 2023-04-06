@@ -1,8 +1,7 @@
 # Stealth in PF2E
 
 ## States of Detection
-#### Unnoticed
-You have no idea it is nearby
+#### Unnoticed -You have no idea it is nearby
 #### Undetected
 You do not know where it is. (May or may not know it is present)
 #### Hidden
