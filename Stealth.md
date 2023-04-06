@@ -1,13 +1,13 @@
 # Stealth in PF2E
 
 ## States of Detection
-#### Unnoticed
+### Unnoticed
 You have no idea it is nearby
-#### Undetected
+### Undetected
 You do not know where it is. (May or may not know it is present)
-#### Hidden
+### Hidden
 Know creature's exact location, but you can't see it.
-#### Observed
+### Observed
 You can see it. (may also be Concealed)
 
 ## Stealthy Actions
