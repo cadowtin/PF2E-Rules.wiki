@@ -13,11 +13,11 @@ You can see it. (may also be Concealed)
 ## Stealthy Actions
 
 ### Hide
-*Use to lower your state of Detection from **Observed** -> **Hidden***
-- Make a _Stealth Check_ contested by _Perception DC_ of everyone observing you. If successful you gain the **Hidden** state from everyone who's DC you beat.
+*Use to lower your state of Detection from **[Observed](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#observed)** -> **[Hidden](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#hidden)***
+- Make a _Stealth Check_ contested by _Perception DC_ of everyone observing you. If successful you gain the **[Hidden](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#hidden)** state from everyone who's DC you beat.
   - Must have either **Cover** or the **Concealed** condition with the observer
   - Add any bonus from Cover to your **Stealth Check**
-- Instantly become **Observed** if you:
+- Instantly become **[Observed](https://github.com/cadowtin/PF2E-Rules/wiki/Stealth#observed)** if you:
   - Lose *Cover* & *Concealment*
   - Take any action that isn't: 
     - **Sneak**
